@@ -1,0 +1,129 @@
+$font: Arial, sans-serif;
+$color:black;
+
+$box-shadow: 5px 5px 10px gray;
+
+
+.body{
+    color: $color;
+    font-family: $font;
+    text-align: center;
+}
+
+.nav-bar{
+    text-align: right;
+    margin-top: 3%;
+    
+}
+
+a{
+    margin-right: 3%;
+    text-decoration: none;
+    color: $color;
+}
+
+a:hover{
+    color: gray;
+}
+
+
+.form{
+    text-align: center;
+    margin-top: 8%;
+    width: 30%;
+    margin-left: 35%;
+}
+
+.google-text{
+    margin-bottom: -3%;
+    font-size: 100px;
+    font-weight: bold;
+}
+
+.image-text{
+    margin-left: 50%;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(6, 107, 240);
+    margin-bottom: -3%;
+}
+
+.search_form{
+    margin-top: 10%;
+}
+
+.box-type{
+    width: 100%;
+    height: 30px;
+    border-radius: 20px;
+    margin-bottom: 5%;
+    border-color: azure;
+    box-shadow: $box-shadow;
+}
+
+.box-search{
+    color:black;
+    width: 30%;
+    height: 30px;
+    
+    border-color: transparent;
+    border-radius: 20px;
+    box-shadow: $box-shadow;
+}
+
+.box-lucky{
+    color:black;
+    width: 30%;
+    height: 30px;
+    
+    border-color: transparent;
+    border-radius: 20px;
+    box-shadow: $box-shadow;
+}
+
+.box-search:hover{  
+    background-color: aliceblue;
+}
+
+.box-lucky:hover{
+    background-color: aliceblue;
+}
+
+.body-advance-search{
+    font-family: $font;
+}
+
+.advance-search-text{
+    
+    color: rgb(207, 68, 68);
+    margin-left: 5%;
+    margin-top: 3%;
+}
+
+.advance-search-form{
+    margin-top: 5%;
+    display: block;
+    margin-left: 5%;
+}
+
+label{
+    display: inline-block;
+    width: 300px;
+}
+
+input{
+    margin-bottom: 2%;
+    width: 700px;
+}
+
+.box-advance-search{
+    color:aliceblue;
+    width: 15%;
+    height: 30px;
+    background-color: cornflowerblue;
+    margin-top: 5%;
+    margin-left: 35%;
+    border-color: transparent;
+    border-radius: 20px;
+    box-shadow: $box-shadow;
+}
